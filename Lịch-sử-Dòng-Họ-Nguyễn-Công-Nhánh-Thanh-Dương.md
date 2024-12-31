@@ -1,4 +1,8 @@
 **Gia phả nhánh Thanh Dương - Họ Nguyễn Công - Chi Nguyễn Công Nỉnh**  
+**Cây gia phả**
+[Bấm vào đây để xem chi tiết cây gia phả](https://cuong-dsoft.github.io/mind-map/#/)
+![image](https://github.com/user-attachments/assets/a7a8e3c5-71d7-4190-9b08-06e18839e447)
+
 **Mô tả tổng quan**
 ### **Tộc Trưởng hiện tại: Nguyễn Công Hùng**
 
